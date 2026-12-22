@@ -51,3 +51,13 @@
 
 ### 📄 Publications
 - (논문 제목), *(학회/저널명)*, 2025.
+
+### 🚀 Projects
+
+| Project | Description | Tools |
+|---|---|---|
+| **AS/RS Storage Capacity Optimization** | 자동창고 저장용량의 다목적 최적화 (석사 연구) | NSGA-II |
+
+<!-- 프로젝트를 추가할 때는 아래 줄을 복사해 표의 마지막 줄 바로 밑에 붙이고 내용을 바꾸기
+| **프로젝트 이름** (2024.03 – 2024.08) | 무엇을 해결했고 결과가 어땠는지 한 줄 | Plant Simulation, SimTalk |
+-->
