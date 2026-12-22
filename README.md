@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Jeongtae-Park-Research/Jeongtae-Park-Research** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jeongtae Park 👋
 
-Here are some ideas to get you started:
+**Simulation & Optimization Engineer / Researcher**
+물리 시스템을 시뮬레이션으로 모델링하고, 다목적 최적화로 의사결정을 돕습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white)](https://내포트폴리오주소)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://내노션주소)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeongtae-park-214442361/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:내이메일)
+
+</div>
+
+---
+
+### 🔬 Research Interests
+- Simulation-based Optimization
+- Multi-objective Optimization (NSGA-II) for AS/RS storage capacity
+- Digital Twin for manufacturing & logistics systems
+
+### 🛠 Tech Stack
+
+<div align="center">
+
+**Simulation**
+
+![Plant Simulation](https://img.shields.io/badge/Siemens_Plant_Simulation-009999?style=flat-square&logo=siemens&logoColor=white)
+![SimTalk](https://img.shields.io/badge/SimTalk-005F73?style=flat-square)
+![SimPy](https://img.shields.io/badge/SimPy-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Optimization**
+
+![NSGA-II](https://img.shields.io/badge/NSGA--II-7C3AED?style=flat-square)
+![pymoo](https://img.shields.io/badge/pymoo-4B5563?style=flat-square)
+
+**Programming & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+
+</div>
+
+### 📄 Publications
+- (논문 제목), *(학회/저널명)*, 2025.
