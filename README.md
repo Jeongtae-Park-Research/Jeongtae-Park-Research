@@ -47,6 +47,43 @@
 ### 📄 Publications
 - (논문 제목), *(학회/저널명)*, 2025.
 
+## 📄 Publications
+
+### 2024
+
+- **[Determination of Storage Capacity of AS/RS for Automotive Plant](https://www.dbpia.co.kr/journal/detail?nodeId=T17114468)**  
+  **Jeongtae Park**  
+  *Master's Thesis, Pusan National University*, 2024.  
+  ![Thesis](https://img.shields.io/badge/Master's_Thesis-64748B?style=flat-square)
+
+### 2023
+
+- **[A Simulation Study on Handshake Location in an AS/RS with Twin Cranes for Mixed-model Production in an Automotive Plant](https://doi.org/10.9709/JKSS.2023.32.4.011)**  
+  **JungTae Park**, Bosung Kim, Taehoon Lee, Seonghwan Lee, Soondo Hong  
+  *Journal of the Korea Society for Simulation*, 32(4), 11–18.  
+  ![KCI](https://img.shields.io/badge/KCI-2563EB?style=flat-square)
+  ![First Author](https://img.shields.io/badge/First_Author-16A34A?style=flat-square)
+
+- **[A Simulation Evaluation of Aisle Design and Operation Policies for an Automated Storage and Retrieval System with Narrow-/Wide-Width Racks](https://db.koreascholar.com/Article/Detail/420448)**  
+  Bosung Kim, **Jeongtae Park**, Soondo Hong  
+  *Journal of Society of Korea Industrial and Systems Engineering*, 46(1), 68–75.  
+  ![KCI](https://img.shields.io/badge/KCI-2563EB?style=flat-square)
+
+### 2022
+
+- **[Research on the Management Scheme of Requirements for Basic Design Vessel System](https://doi.org/10.5762/KAIS.2022.23.12.64)**  
+  Sang-Min Choi, Ki-Hun Kim, **Jeong-Tae Park**, Ji-Hwan Hwang, Kyu-Min Kim, Yeong-Min Lee  
+  *Journal of the Korea Academia-Industrial Cooperation Society*, 23(12), 64–71.  
+  ![KCI](https://img.shields.io/badge/KCI-2563EB?style=flat-square)
+
+- **[Yard Template Planning in a Transshipment Hub: Gaussian Process Regression](https://doi.org/10.1109/WSC57314.2022.10015251)**  
+  Bonggwon Kang, **Jungtae Park**, Soondo Hong, Permata Vallentino Eko Joatiko  
+  *2022 Winter Simulation Conference (WSC)*, IEEE, pp. 1979–1989.  
+  ![Scopus](https://img.shields.io/badge/Scopus-F97316?style=flat-square)
+  ![IEEE](https://img.shields.io/badge/IEEE-00629B?style=flat-square)
+
+---
+
 </div>
 
 ---
