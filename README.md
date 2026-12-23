@@ -1,6 +1,64 @@
 <div align="center">
 
-# Hi, I'm Jeongtae Park 👋
+
+<h1 align="center">
+  Understanding Systems, Solving Problems.
+</h1>
+
+<h3 align="center">
+  Jeongtae Park
+</h3>
+
+<p align="center">
+  <b>Discrete-Event Simulation & Optimization Engineer / Researcher</b>
+</p>
+
+<p align="center">
+  <i>
+    "The formulation of a problem is often more essential than its solution."
+  </i>
+</p>
+
+<p align="center">
+  — Albert Einstein & Leopold Infeld, <i>The Evolution of Physics</i> (1938)
+</p>
+
+<!-- 기존 Portfolio, Notion, LinkedIn, Email 배지 코드 삽입 -->
+
+---
+
+## Research Interests
+
+### Theoretical Foundations
+
+- Semiotics
+- Automata Theory
+
+### Modeling & Simulation
+
+- Discrete-Event Simulation (DES)
+- Discrete Event System Specification (DEVS)
+- Agent-Based Modeling (ABM)
+- Simulation Engine Development
+
+### Optimization
+
+- Multi-Objective Optimization
+- Inventory Optimization
+- System Optimization
+
+### Systems Engineering
+
+- Systems Engineering
+- System Modeling
+- System Architecture
+
+<p align="center">
+  <b>Understand → Formulate → Model → Simulate → Optimize</b>
+</p>
+
+# Simple answer for complex question👋
+# System can help for problem solving 👋
 
 **Simulation & Optimization Engineer / Researcher**
 물리 시스템을 시뮬레이션으로 모델링하고, 다목적 최적화로 의사결정을 돕습니다.
