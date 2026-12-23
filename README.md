@@ -4,11 +4,11 @@
 <h1 align="center">Jesus is King.</h1>
 
 <p align="center">
-  <b>Jeongtae Park</b>
+  <b>Discrete-Event Simulation Engineer</b>
 </p>
 
 <p align="center">
-  Discrete-Event Simulation & Optimization Engineer / Researcher
+  Siemens Tecnomatix Plant Simulation / Python
 </p>
 
 ---
