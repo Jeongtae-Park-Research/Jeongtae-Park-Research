@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<h1 align="center">Understanding Systems, Solving Problems.</h1>
+<h1 align="center">Jesus is King.</h1>
 
 <p align="center">
   <b>Jeongtae Park</b>
