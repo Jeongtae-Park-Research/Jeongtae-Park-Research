@@ -45,8 +45,16 @@
 - Multi-objective Optimization (NSGA-II) for AS/RS storage capacity
 - Digital Twin for manufacturing & logistics systems
 
+</div>
+
+---
+
 ### 📄 Publications
 - (논문 제목), *(학회/저널명)*, 2025.
+
+</div>
+
+---
 
 ### 🛠 Projects
 
