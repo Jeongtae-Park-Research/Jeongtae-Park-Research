@@ -36,52 +36,17 @@
 
 </p>
 
-
----
-
-</div>
-
----
-
 ### 🔬 Research Interests
 - Simulation-based Optimization
 - Multi-objective Optimization (NSGA-II) for AS/RS storage capacity
 - Digital Twin for manufacturing & logistics systems
-
-### 🛠 Tech Stack
-
-<div align="center">
-
-**Simulation**
-
-![Plant Simulation](https://img.shields.io/badge/Siemens_Plant_Simulation-009999?style=flat-square&logo=siemens&logoColor=white)
-![SimTalk](https://img.shields.io/badge/SimTalk-005F73?style=flat-square)
-![SimPy](https://img.shields.io/badge/SimPy-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Optimization**
-
-![NSGA-II](https://img.shields.io/badge/NSGA--II-7C3AED?style=flat-square)
-![pymoo](https://img.shields.io/badge/pymoo-4B5563?style=flat-square)
-
-**Programming & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 
 </div>
 
 ### 📄 Publications
 - (논문 제목), *(학회/저널명)*, 2025.
 
-### 🚀 Projects
+### 🛠 Projects
 
 | Project | Description | Tools |
 |---|---|---|
