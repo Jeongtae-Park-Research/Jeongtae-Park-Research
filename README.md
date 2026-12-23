@@ -4,7 +4,7 @@
 <h1 align="center">Jesus is King.</h1>
 
 <p align="center">
-  <b>Discrete-Event Simulation Engineer</b>
+  <b>Discrete-Event Simulation Engineer, Jeogntae Park</b>
 </p>
 
 <p align="center">
