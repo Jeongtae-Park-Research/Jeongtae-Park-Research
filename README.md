@@ -36,9 +36,6 @@
   ![Master's Thesis](https://img.shields.io/badge/Master's_Thesis-1-16A34A?style=flat-square)
   <br>
   ![Industrial Projects](https://img.shields.io/badge/Industrial_Projects-6-475569?style=flat-square)
-  ![Execution](https://img.shields.io/badge/Execution-4-2563EB?style=flat-square)
-  ![Support](https://img.shields.io/badge/Support-2-64748B?style=flat-square)
-  ![Research Projects](https://img.shields.io/badge/Research_Projects-1-16A34A?style=flat-square)
 
 </p>
 
@@ -95,8 +92,6 @@
 ---
 
 ### 🛠 Projects
-
-### Industrial Projects
 
 | Industry / Product | Project | Period | Role |
 | :--- | :--- | :---: | :---: |
