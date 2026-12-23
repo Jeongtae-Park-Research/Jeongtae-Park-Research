@@ -36,6 +36,10 @@
 
 </p>
 
+</div>
+
+---
+
 ### 🔬 Research Interests
 - Simulation-based Optimization
 - Multi-objective Optimization (NSGA-II) for AS/RS storage capacity
