@@ -25,14 +25,15 @@
 
 
 <p align="center">
- 
-  ![Publications](https://img.shields.io/badge/Publications-5-475569?style=flat-square)
-  ![Journal Articles](https://img.shields.io/badge/Journal_Articles-3-2563EB?style=flat-square)
-  ![Conference Papers](https://img.shields.io/badge/Conference_Papers-1-EA580C?style=flat-square)
-  ![Master's Thesis](https://img.shields.io/badge/Master's_Thesis-1-16A34A?style=flat-square)
-  <br>
+  
   <a href="https://내포트폴리오주소"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white"/></a>
   <a href="https://app.notion.com/p/43f66c9b49ec8032b519e35f91742ff8?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/></a>
+  <br>
+  ![Publications](https://img.shields.io/badge/Publications-5-475569?style=flat-square)
+  ![Journal Articles](https://img.shields.io/badge/Journal_Articles-3-2563EB?style=flat-square)
+  <br>
+  ![Conference Papers](https://img.shields.io/badge/Conference_Papers-1-EA580C?style=flat-square)
+  ![Master's Thesis](https://img.shields.io/badge/Master's_Thesis-1-16A34A?style=flat-square)
 
 </p>
 
