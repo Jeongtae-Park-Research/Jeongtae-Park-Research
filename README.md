@@ -95,6 +95,32 @@
 |---|---|---|
 | **AS/RS Storage Capacity Optimization** | 자동창고 저장용량의 다목적 최적화 (석사 연구) | NSGA-II |
 
+## 🛠️ Projects
+
+![Industrial Projects](https://img.shields.io/badge/Industrial_Projects-6-475569?style=flat-square)
+![Execution](https://img.shields.io/badge/Execution-4-2563EB?style=flat-square)
+![Support](https://img.shields.io/badge/Support-2-64748B?style=flat-square)
+![Research Projects](https://img.shields.io/badge/Research_Projects-1-16A34A?style=flat-square)
+
+### Industrial Projects
+
+| Industry / Product | Project | Period | Role |
+| :--- | :--- | :---: | :---: |
+| **Glass Substrates** | New Production Line Capacity Validation | 2026.04 – 2026.10 | Execution |
+| **Shipbuilding** | Digital Twin PoC | 2025.10 – 2025.12 | Execution |
+| **Shipbuilding** | Ship Block Erection Process Planning | 2025.07 – 2025.09 | Execution |
+| **Automotive Rubber Components** | New Production Line Capacity Validation | 2024.07 – 2025.03 | Execution |
+| **Semiconductor Equipment** | New Production Line Capacity Validation | 2021.05 – 2021.08 | Support |
+| **Power Semiconductors** | New Production Line Capacity Validation | 2020.10 – 2021.01 | Support |
+
+### Research Projects
+
+| Project | Description | Methodology |
+| :--- | :--- | :--- |
+| **AS/RS Storage Capacity Optimization** | Multi-objective optimization of AS/RS storage capacity | NSGA-II |
+
+---
+
 <!-- 프로젝트를 추가할 때는 아래 줄을 복사해 표의 마지막 줄 바로 밑에 붙이고 내용을 바꾸기
 | **프로젝트 이름** (2024.03 – 2024.08) | 무엇을 해결했고 결과가 어땠는지 한 줄 | Plant Simulation, SimTalk |
 -->
