@@ -44,12 +44,12 @@
 
 ---
 
-### 📄 Publications
-
 ![Publications](https://img.shields.io/badge/Publications-5-475569?style=flat-square)
 ![Journal Articles](https://img.shields.io/badge/Journal_Articles-3-2563EB?style=flat-square)
 ![Conference Papers](https://img.shields.io/badge/Conference_Papers-1-EA580C?style=flat-square)
 ![Master's Thesis](https://img.shields.io/badge/Master's_Thesis-1-16A34A?style=flat-square)
+
+### 📄 Publications
 
 ### 2024
 
