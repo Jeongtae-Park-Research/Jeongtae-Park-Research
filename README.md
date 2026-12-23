@@ -24,10 +24,10 @@
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-92400E?style=flat" alt="Portfolio"/>
-  <img src="https://img.shields.io/badge/Notion-52525B?style=flat" alt="Notion"/>
-  <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=flat" alt="LinkedIn"/>
-  <img src="https://img.shields.io/badge/Email-B91C1C?style=flat" alt="Email"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white)](https://내포트폴리오주소)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://내노션주소)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeongtae-park-214442361/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:내이메일)
 </p>
 
 ---
@@ -129,10 +129,7 @@
 **Simulation & Optimization Engineer / Researcher**
 물리 시스템을 시뮬레이션으로 모델링하고, 다목적 최적화로 의사결정을 돕습니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white)](https://내포트폴리오주소)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://내노션주소)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeongtae-park-214442361/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:내이메일)
+
 
 </div>
 
