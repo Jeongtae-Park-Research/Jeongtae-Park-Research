@@ -28,7 +28,6 @@
  
   <a href="https://내포트폴리오주소"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white"/></a>
   <a href="https://app.notion.com/p/43f66c9b49ec8032b519e35f91742ff8?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/></a>
-  <a href="https://huggingface.co/내아이디"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/></a>
 
 </p>
 
