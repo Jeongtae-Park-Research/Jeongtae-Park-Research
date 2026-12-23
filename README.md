@@ -1,6 +1,72 @@
 <div align="center">
 
 
+<h1 align="center">Understanding Systems, Solving Problems.</h1>
+
+<p align="center">
+  <b>Jeongtae Park</b>
+</p>
+
+<p align="center">
+  Discrete-Event Simulation & Optimization Engineer / Researcher
+</p>
+
+---
+
+<p align="center">
+  <i>"The formulation of a problem is often more essential than its solution."</i>
+</p>
+
+<p align="center">
+  — Albert Einstein & Leopold Infeld, <i>The Evolution of Physics</i> (1938)
+</p>
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Portfolio-92400E?style=flat" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Notion-52525B?style=flat" alt="Notion"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=flat" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Email-B91C1C?style=flat" alt="Email"/>
+</p>
+
+---
+
+<h2 align="left">Research Interests</h2>
+
+<h4 align="left">Theoretical Foundations</h4>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Semiotics-52525B?style=flat" alt="Semiotics"/>
+  <img src="https://img.shields.io/badge/Automata%20Theory-52525B?style=flat" alt="Automata Theory"/>
+</p>
+
+<h4 align="left">Modeling & Simulation</h4>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Discrete--Event%20Simulation-1D4ED8?style=flat" alt="DES"/>
+  <img src="https://img.shields.io/badge/DEVS-1D4ED8?style=flat" alt="DEVS"/>
+  <img src="https://img.shields.io/badge/Agent--Based%20Modeling-1D4ED8?style=flat" alt="ABM"/>
+  <img src="https://img.shields.io/badge/Simulation%20Engine%20Development-1D4ED8?style=flat" alt="Simulation Engine Development"/>
+</p>
+
+<h4 align="left">Optimization</h4>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Multi--Objective%20Optimization-15803D?style=flat" alt="Multi-Objective Optimization"/>
+  <img src="https://img.shields.io/badge/Inventory%20Optimization-15803D?style=flat" alt="Inventory Optimization"/>
+  <img src="https://img.shields.io/badge/System%20Optimization-15803D?style=flat" alt="System Optimization"/>
+</p>
+
+<h4 align="left">Systems Engineering</h4>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Systems%20Engineering-7E22CE?style=flat" alt="Systems Engineering"/>
+  <img src="https://img.shields.io/badge/System%20Modeling-7E22CE?style=flat" alt="System Modeling"/>
+  <img src="https://img.shields.io/badge/System%20Architecture-7E22CE?style=flat" alt="System Architecture"/>
+</p>
+
+
 <h1 align="center">
   Understanding Systems, Solving Problems.
 </h1>
