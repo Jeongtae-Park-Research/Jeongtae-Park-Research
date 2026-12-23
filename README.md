@@ -34,6 +34,11 @@
   <br>
   ![Conference Papers](https://img.shields.io/badge/Conference_Papers-1-EA580C?style=flat-square)
   ![Master's Thesis](https://img.shields.io/badge/Master's_Thesis-1-16A34A?style=flat-square)
+  <br>
+  ![Industrial Projects](https://img.shields.io/badge/Industrial_Projects-6-475569?style=flat-square)
+  ![Execution](https://img.shields.io/badge/Execution-4-2563EB?style=flat-square)
+  ![Support](https://img.shields.io/badge/Support-2-64748B?style=flat-square)
+  ![Research Projects](https://img.shields.io/badge/Research_Projects-1-16A34A?style=flat-square)
 
 </p>
 
@@ -91,17 +96,6 @@
 
 ### 🛠 Projects
 
-| Project | Description | Tools |
-|---|---|---|
-| **AS/RS Storage Capacity Optimization** | 자동창고 저장용량의 다목적 최적화 (석사 연구) | NSGA-II |
-
-## 🛠️ Projects
-
-![Industrial Projects](https://img.shields.io/badge/Industrial_Projects-6-475569?style=flat-square)
-![Execution](https://img.shields.io/badge/Execution-4-2563EB?style=flat-square)
-![Support](https://img.shields.io/badge/Support-2-64748B?style=flat-square)
-![Research Projects](https://img.shields.io/badge/Research_Projects-1-16A34A?style=flat-square)
-
 ### Industrial Projects
 
 | Industry / Product | Project | Period | Role |
@@ -113,11 +107,6 @@
 | **Semiconductor Equipment** | New Production Line Capacity Validation | 2021.05 – 2021.08 | Support |
 | **Power Semiconductors** | New Production Line Capacity Validation | 2020.10 – 2021.01 | Support |
 
-### Research Projects
-
-| Project | Description | Methodology |
-| :--- | :--- | :--- |
-| **AS/RS Storage Capacity Optimization** | Multi-objective optimization of AS/RS storage capacity | NSGA-II |
 
 ---
 
