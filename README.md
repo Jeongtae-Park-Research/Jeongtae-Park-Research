@@ -27,7 +27,7 @@
 <p align="center">
   <a href="https://내포트폴리오주소"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=googlechrome&logoColor=white"/></a>
   <a href="https://내노션주소"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/></a>
-  <a href="https://내링크드인주소"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/jeongtae-park-214442361/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:내이메일주소"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
