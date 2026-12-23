@@ -79,8 +79,6 @@
   ![Scopus](https://img.shields.io/badge/Scopus-F97316?style=flat-square)
   ![IEEE](https://img.shields.io/badge/IEEE-00629B?style=flat-square)
 
----
-
 </div>
 
 ---
