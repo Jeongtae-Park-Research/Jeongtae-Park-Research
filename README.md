@@ -73,59 +73,6 @@
   <img src="https://img.shields.io/badge/System%20Architecture-7E22CE?style=flat" alt="System Architecture"/>
 </p>
 
-
-<h1 align="center">
-  Understanding Systems, Solving Problems.
-</h1>
-
-<h3 align="center">
-  Jeongtae Park
-</h3>
-
-<p align="center">
-  <b>Discrete-Event Simulation & Optimization Engineer / Researcher</b>
-</p>
-
-<p align="center">
-  <i>
-    "The formulation of a problem is often more essential than its solution."
-  </i>
-</p>
-
-<p align="center">
-  — Albert Einstein & Leopold Infeld, <i>The Evolution of Physics</i> (1938)
-</p>
-
-<!-- 기존 Portfolio, Notion, LinkedIn, Email 배지 코드 삽입 -->
-
----
-
-## Research Interests
-
-### Theoretical Foundations
-
-- Semiotics
-- Automata Theory
-
-### Modeling & Simulation
-
-- Discrete-Event Simulation (DES)
-- Discrete Event System Specification (DEVS)
-- Agent-Based Modeling (ABM)
-- Simulation Engine Development
-
-### Optimization
-
-- Multi-Objective Optimization
-- Inventory Optimization
-- System Optimization
-
-### Systems Engineering
-
-- Systems Engineering
-- System Modeling
-- System Architecture
-
 <p align="center">
   <b>Understand → Formulate → Model → Simulate → Optimize</b>
 </p>
